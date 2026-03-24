@@ -1,0 +1,9 @@
+{
+  "/api": {
+    "target": "https://workspace.somee.com/publish",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug",
+    "cookieDomainRewrite": "localhost"  
+  }
+}
